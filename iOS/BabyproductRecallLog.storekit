@@ -1,0 +1,27 @@
+{
+  "identifier" : "BabyproductRecallLog",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "BabyproductRecallLogPro",
+      "localizations" : [
+        {
+          "description" : "Unlock Manual recall-check reminders and product photo storage.",
+          "displayName" : "BabyproductRecallLog Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.shimondeitel.recallwatch.pro",
+      "referenceName" : "BabyproductRecallLog Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {},
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
